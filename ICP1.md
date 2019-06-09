@@ -1,4 +1,4 @@
-** **Python and Deep Learning: Special Topics** **
+****Python and Deep Learning: Special Topics****
 
 ** **Harish Tata** **
 
