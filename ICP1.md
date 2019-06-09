@@ -1,8 +1,8 @@
 ****Python and Deep Learning: Special Topics****
 
-** **Harish Tata** **
+****Harish Tata****
 
-** **Class ID: 25** **
+****Class ID: 25****
 
 # Objectives:
 1. State differences between Python 2 and Python 3 version.
@@ -36,23 +36,39 @@ I love playing with pythons
 * Here input() returns a string always
 
 ## Deleting at least 2 chars and Reverse the string
-
+### Code
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/ICP1/Docs/Reverse_String_Code.PNG)
 
+* Reverse string function is called
+* Input is taken from the console
+* last and last but second chars are removed (remove function is called)
+* Reverse the string by calling reverse function
+
+### Output
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/ICP1/Docs/Reverse_String_output.PNG)
 
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/ICP1/Docs/Reverse_String_output1.PNG)
 
-## Arithmetic oPerations
-
+## Arithmetic Operations
+### Code
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/ICP1/Docs/Arithmetic_code.PNG)
 
+* Take 2 numbers from the console
+* Call the arithmetic operation functions i.e add, subtract, multiply, divide
+
+### Output
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/ICP1/Docs/Arithmetic_Output.PNG)
 
 ## Replacing python with pythons
+### Code
 
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/ICP1/Docs/Replaced_String_Code.PNG)
 
+* Take the string from the console
+* convert into lower case
+* Replace the "python" with "pythons" by using replace method
+
+### Output
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/ICP1/Docs/Replaced_String_Output.PNG)
 
 
