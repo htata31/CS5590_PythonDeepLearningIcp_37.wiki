@@ -63,4 +63,4 @@ Use dataset available in "https://umkc.box.com/s/ea6wn1cidukan67t02j60nmp1ljln3k
 ### Output
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/ICP4/Docs/SVC_RBF_Output.PNG)
 
-# We can conclude that SVM with the Linear Kernal has better accuracy compared to Naive Bayes and RBF Kernal
+# We can conclude that SVM with the Linear Kernel has better accuracy compared to Naive Bayes and RBF Kernel
