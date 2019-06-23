@@ -48,5 +48,9 @@ Class ID: 37
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/ICP5/Docs/Multiple_Regression_Code.PNG)
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/ICP5/Docs/Multiple_Regression_Code1.PNG)
 
+### Note
+The value of RMSE should be as minimal as possible and the value of R2 should be near to 1.
+
 ## output
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/ICP5/Docs/Multiple_Regression_Output.PNG)
+
