@@ -6,25 +6,22 @@ Class ID: 37
 
 # Objectives:
 1. Extract the following web URL text using BeautifulSouphttps://en.wikipedia.org/wiki/Google 
-
 2. Save it in input.txt
-
 3. Apply the following on the text and show output:
-* Tokenization
-* POS
-* Stemming
-* Lemmatization 
-* Trigram
-* Named Entity Recognition
-	
+   * Tokenization
+   * POS
+   * Stemming
+   * Lemmatization 
+   * Trigram
+   * Named Entity Recognition	
 4. Change the classifier in the given code to
-* KNeighborsClassifierand see how accuracy changes
-* change the tfidf vectorizer to use bigram and see how the accuracy changes    TfidfVectorizer(ngram_range=(1,2))
-* Put argument stop_words='english'and see how accuracy changes.
+   * KNeighborsClassifierand see how accuracy changes
+   * change the TFIDF vectorizer to use bigram and see how the accuracy changes    TfidfVectorizer(ngram_range=(1,2))
+   * Put argument stop_words='english'and see how accuracy changes.
 
 # Scraping
 # Code
-* Import the required packages beautifulsoup and requests
+* Import the required packages beautiful soup and requests
 * Request the URL
 * Parse the webpage with the html parser
 * Extract the text by specifying the class mw-parser-output
