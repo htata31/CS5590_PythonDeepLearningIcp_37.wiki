@@ -47,9 +47,9 @@ Class ID: 37
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP2/Docs/Without_Scalling_Code.PNG)
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP2/Docs/Without_Scalling_Acc.PNG)
 ## Conclusion
-The Accuracy with RELU activation layer is 98.07%
-The Accuracy with RELU and TANH activation layer is 96.57%
-The Accuracy with RELU AND SIGMOID activation layer is 96 %
-The Accuracy of the model without scaling is 40.5%
+1. The Accuracy with RELU activation layer is 98.07%
+1. The Accuracy with RELU and TANH activation layer is 96.57%
+1. The Accuracy with RELU AND SIGMOID activation layer is 96 %
+1. The Accuracy of the model without scaling is 40.5%
 
 
