@@ -13,10 +13,15 @@ Class ID: 37
 * Import the necessary Packages required 
 * Import the minst data and load all of the train and test data(including images and labels).
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP2/Docs/Import_data.PNG)
+## Reshaping
+* Reshaping the array to 4-dims so that it can work with the Keras API
+![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP2/Docs/Reshaping.PNG)
 ## Scaling
+* Scaling is to normalize the data and it is required in a neural network
+* This can be achieved by dividing it with 255 (it is the difference of the max RGB and min RGB)
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP2/Docs/Scaling_data.PNG)
 ## Model
-* Deep learning model with one hidden layer with activation function "relu"
+* Deep learning model with one hidden layer with activation function "RELU"
 * The activation function in the output layer is "softmax" because the target is multi-classification
 * The hyperparameters are as follows epochs=20, batchsize=256, optimizer is rmsprop
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP2/Docs/Softmax_code.PNG)
