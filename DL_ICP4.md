@@ -12,7 +12,7 @@ Class ID: 37
 ## Import Data
 * Import the necessary Packages required 
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP4/Docs/Import_Statements.PNG)
-* Import the cifar dataset and load all of the train and test data(including images and labels).
+* Import the cifar dataset and load all of the train and test data.
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP4/Docs/Load_data.PNG)
 ## Normalize
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP4/Docs/Normalize.PNG)
