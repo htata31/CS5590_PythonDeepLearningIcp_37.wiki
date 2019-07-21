@@ -60,19 +60,22 @@ Doing One hot Encoding for the 10 classes present in the dataset
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP4/Docs/Model_fit.PNG)
 ## Accuracies
 ### Model1
-* The Accuracy for model1 is 48.90%
+* The Accuracy for model1 is 48.90%.
+
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP4/Docs/Model1_accuracy.PNG)
 ### Model2
-* The Accuracy for model1 with adding conv2d layers with variation in the number of neurons is 36.89%
+* The Accuracy for model1 with adding conv2d layers with variation in the number of neurons is 36.89%.
+
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP4/Docs/Model2_Accuracy.PNG)
 ## Tensorboard
-* Here is the code for loading the tensorboard in google colab and following are the graphs of accuracy and loss
+* Here is the code for loading the tensorboard in google colab and following are the graphs of accuracy and loss.
+
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP4/Docs/Load_tensorboard_code.PNG)
 ### Accuracy
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP4/Docs/Acc_tensorboard.PNG)
 ### Loss
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP4/Docs/Loss%20plot.PNG)
-## Predict 4 images from Test dataset
+## Predict 4 images from the Test dataset
 * Code for predicting the results of 4 images in the test data set with the model already got trained
 * As you can see the result the second vector is one hot encoded
 * It shows 1 that is the class it is representing
@@ -80,3 +83,5 @@ Doing One hot Encoding for the 10 classes present in the dataset
 * The third image has 1 for the 9th class and see the values in the predicted values, it is the highest values.
 * The 3rd image got predicted correctly.
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP4/Docs/Predict4_data.PNG)
+## Conclusion
+* The Model1 has better accuracy compared to model 2.
