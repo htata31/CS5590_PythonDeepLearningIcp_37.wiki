@@ -52,7 +52,7 @@ Now Save the model into the drive, with name final.h5 and load the model.
 2- positive
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP5/Docs/Sentiment_Encode.PNG)
 * With the model loaded predict the text to which class it belongs
-* From the following we can say that it belongs to neutral class
+* From the following, we can say that it belongs to the neutral class
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP5/Docs/Sentiment_Prediction.PNG)
 ## GridSearchCv
 * It has the provision of providing different hyperparameters
