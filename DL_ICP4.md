@@ -38,5 +38,6 @@ Class ID: 37
 ### Accuracy
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP4/Docs/Acc_tensorboard.PNG)
 ### Loss
+![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP4/Docs/Loss%20plot.PNG)
 ## Predict 4 images from test dataset
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP4/Docs/Predict4_data.PNG)
