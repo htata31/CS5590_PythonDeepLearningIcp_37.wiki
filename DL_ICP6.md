@@ -37,6 +37,7 @@ Class ID: 37
 ## Visualize the Input and Reconstructed representation of Images
 * The input and noisy images and noisy reconstructed representation of the autoencoder.
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP6/Docs/Plot_images2_code.PNG)
+### Results
 ![](https://github.com/htata31/CS5590_PythonDeepLearningIcp_37/blob/master/DL_ICP6/Docs/Plot_images2.PNG)
 ## Loss and Accuracy Plot
 ### Accuracy
